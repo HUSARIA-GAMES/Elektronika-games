@@ -64,3 +64,5 @@ Elektronika LCD games
 -Цирк, Tsirk, Cyrk, Circus
 
 -Сказка, Skazka, Baśń, Fairy Tale
+
+-Поле чудес, Pole chudes, Pole cudów, Field of Wonders
