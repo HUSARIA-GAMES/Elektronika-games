@@ -62,3 +62,5 @@ Elektronika LCD games
 -Хоккей, Khokkey, Hokej, Hockey
 
 -Цирк, Tsirk, Cyrk, Circus
+
+-Сказка, Skazka, Baśń, Fairy Tale
