@@ -33,11 +33,13 @@ Elektronika LCD games
 
 -Кот-рыболов, Kot-rybolov, Kot rybak, The Fishing Cat
 
--Микки Маус, Mikki Maus, Myszka Miki, Mickey Mouse
+-Микки Маус (Версия 1), Mikki Maus (Versiya 1), Myszka Miki (Wersja 1), Mickey Mouse (Version 1)
+
+-Микки Маус (Версия 2), Mikki Maus (Versiya 2), Myszka Miki (Wersja 2), Mickey Mouse (Version 2)
 
 -Морская Атака, Morskaya ataka, Atak morski, Naval Attack
 
--Морской бой, Morskoy boy, Bitwa morska, Naval Battle
+-Морской бой (Версия 1), Morskoy boy (Versiya 1), Bitwa morska (Wersja 1), Naval Battle (Version 1)
 
 -Ниндзя, Nindzya, Ninja, Ninja
 
