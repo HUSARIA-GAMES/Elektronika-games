@@ -41,6 +41,8 @@ Elektronika LCD games
 
 -Морской бой (Версия 1), Morskoy boy (Versiya 1), Bitwa morska (Wersja 1), Naval Battle (Version 1)
 
+-Морской бой (Версия 2), Morskoy boy (Versiya 2), Bitwa morska (Wersja 2), Naval Battle (Version 2)
+
 -Ниндзя, Nindzya, Ninja, Ninja
 
 -Ниндзя-черепашки, Nindzya-cherepashki, Wojownicze Żółwie Ninja, Teenage Mutant Ninja Turtles
