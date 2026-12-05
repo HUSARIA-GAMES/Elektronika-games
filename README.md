@@ -72,3 +72,5 @@ Elektronika LCD games
 -Сказка, Skazka, Baśń, Fairy Tale
 
 -Поле чудес, Pole chudes, Pole cudów, Field of Wonders
+
+-Винни-Пух, Vinni-Pukh, Kubuś Puchatek, Winnie-the-Pooh
