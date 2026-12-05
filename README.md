@@ -31,6 +31,8 @@ Elektronika LCD games
 
 -Космический полёт, Kosmicheskiy polyot, Lot kosmiczny, Space Flight
 
+-Космические встречи, Kosmicheskie vstrechi, Kosmiczne spotkania, Space Encounters
+
 -Кот-рыболов, Kot-rybolov, Kot rybak, The Fishing Cat
 
 -Микки Маус (Версия 1), Mikki Maus (Versiya 1), Myszka Miki (Wersja 1), Mickey Mouse (Version 1)
